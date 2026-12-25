@@ -36,7 +36,7 @@ tags:
 
 > [!note]- Notes
 > - Tarte au citron energy, but cranberry — and naturally wheat-free thanks to the hazelnut–rice flour crust.
-> - Make it in stages: crust and curd both keep 1–2 days ahead; the finished tart keeps a couple of days at room temperature.
+> - Make it in stages: crust and curd both keep 1–2 days ahead; the finished tart keeps 3–4 days in the fridge.
 > - For the most vibrant color, purée the cooked cranberries before sieving instead of just milling.
 
 ## Ingredients
@@ -65,11 +65,11 @@ tags:
 5. Heat oven to 350°F. Bake the chilled shell about 15 minutes, until lightly brown. Cool.
 6. **Curd:** Simmer cranberries, sugar, orange juice and peel in a saucepan over medium heat until the berries have popped and softened, about 10 minutes. Press through a food mill or medium sieve into a bowl (or purée first, then fine-sieve, for the most vibrant color). Whisk the butter into the warm liquid.
 7. Lightly beat the eggs and yolks in a bowl. Slowly whisk in a cup of the warm cranberry liquid to temper, then combine everything and whisk together. Return to the pot and cook over low heat until nearly bubbling and thickened, about 10 minutes. Cool to room temperature (or press plastic wrap onto the surface and refrigerate up to 1 day).
-8. Pour the cooled curd into the cooled shell and smooth the top. Bake at 350°F for 10 minutes to set. Cool on a rack. Keeps at room temperature up to 2 days.
+8. Pour the cooled curd into the cooled shell and smooth the top. Bake at 350°F for 10 minutes to set. Cool on a rack. Refrigerate within 2 hours; keeps 3–4 days.
 
 ## To Serve
 
-- Room temperature, maybe with softly whipped cream. A Thanksgiving standout.
+- Room temperature (out of the fridge 2 hours at most), maybe with softly whipped cream. A Thanksgiving standout.
 
 ## Variations & Substitutions
 

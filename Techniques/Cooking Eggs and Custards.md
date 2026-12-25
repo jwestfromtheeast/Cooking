@@ -22,7 +22,7 @@ tags:
 
 > [!warning]+ Safety
 > - The FDA's advice is firm yolks and whites, and 160°F for egg dishes. Use pasteurized eggs for runny yolks or molten centers if you're cooking for anyone at higher risk.
-> - Refrigerate cooked egg dishes within 2 hours. That's stricter than the 2 days at room temperature in the [[Cranberry Curd Tart]] note, so the fridge is the cautious choice.
+> - Refrigerate cooked egg dishes within 2 hours and eat them within 3–4 days. That includes the [[Cranberry Curd Tart]].
 
 ## Why It Works
 
