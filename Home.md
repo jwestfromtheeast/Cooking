@@ -5,7 +5,7 @@ tags:
 
 # 🍳 Recipe Library
 
-See [[Tags & Conventions]] for how everything is organized · Browse everything in [[Recipe Browser]]
+See [[Tags & Conventions]] for how everything is organized · Browse everything in [[Recipe Browser]] · Learn the skills in [[#🔪 Techniques|Techniques]]
 
 ## 📊 At a glance
 
@@ -63,4 +63,13 @@ FROM "Recipes"
 WHERE last_made
 SORT last_made DESC
 LIMIT 10
+```
+
+## 🔪 Techniques
+
+```dataview
+TABLE rows.file.link as Techniques, length(rows) as Count
+FROM "Techniques"
+GROUP BY category as Category
+SORT Category ASC
 ```

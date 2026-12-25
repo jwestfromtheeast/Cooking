@@ -22,8 +22,10 @@ Cooking/
 │   ├── Thai/
 │   ├── <Country>/           ← one folder per country-level cuisine, Title Case
 │   └── Other/               ← fusion, unknown, or uncategorizable
+├── Techniques/              ← how-to notes, one per skill (tagged #technique, not #recipe)
 ├── Templates/
-│   └── Recipe Template.md   ← Templater-powered, prompts on creation
+│   ├── Recipe Template.md   ← Templater-powered, prompts on creation
+│   └── Technique Template.md
 └── Meta/                    ← docs & index notes (this file, Recipe Browser)
 ```
 
@@ -77,3 +79,21 @@ Recipes use `#` for the title and `##` for sections, in this order: **At a Glanc
 2. Answer the prompts (name, cuisine, type, difficulty, times, key ingredients…).
 3. The note auto-fills its frontmatter, tags itself, and moves into `Recipes/<Cuisine>/`.
 4. Paste in ingredients and directions. Done — it appears on [[Home]] automatically.
+
+## Techniques
+
+Technique notes live flat in `Techniques/` and are tagged `#technique` plus `#technique/<category>`, never `#recipe`, so they stay out of every recipe table and count.
+
+| Property     | Type | Example      | Notes                                    |
+| ------------ | ---- | ------------ | ---------------------------------------- |
+| `aliases`    | list | `[Searing]`  | Other names, so `[[Searing]]` autocompletes |
+| `category`   | text | `stovetop`   | basics, stovetop, oven, sauces, baking   |
+| `difficulty` | text | `easy`       | easy, medium, hard (property only, no tag) |
+| `date_added` | date | `2026-12-25` |                                          |
+| `tags`       | list | `technique`, `technique/stovetop` |                     |
+
+Sections, in this order: **At a Glance** callout → **Safety** callout (only if it matters) → **Why It Works** → **Directions** → **What to Look For** → **Common Mistakes** → **Used In** → **Log** → **Sources**.
+
+**Used In** is a list of `[[recipe]]` links with a few words on how each dish uses the technique. The table under it builds itself from those links, and also picks up any recipe or component that links to the technique, so a link from either side is enough.
+
+To add one: **Templater: Create new note from template** → `Technique Template`. Write it in your own words and credit where the facts came from under **Sources**.
